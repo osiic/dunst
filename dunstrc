@@ -1,58 +1,87 @@
+# Dunst configuration - Catppuccin Mocha
+# Reference: /etc/dunst/dunstrc (dunst 1.13+)
+
 [global]
+    monitor = 0
     follow = mouse
+
+    width = (260, 360)
+    height = (0, 260)
+    origin = top-right
+    offset = (14, 14)
+    scale = 0
+    notification_limit = 5
+
+    progress_bar = true
+    progress_bar_height = 8
+    progress_bar_frame_width = 1
+    progress_bar_min_width = 150
+    progress_bar_max_width = 320
+    progress_bar_corner_radius = 0
+
     indicate_hidden = yes
-
-    offset = 10x10
-
-    notification_height = 0
-
+    transparency = 0
     separator_height = 2
-
-    padding = 8
-    horizontal_padding = 8
-    text_icon_padding = 0
+    padding = 10
+    horizontal_padding = 12
+    text_icon_padding = 10
     frame_width = 2
-
-    frame_color = "#a6adc8"
+    frame_color = "#b4befe"
+    gap_size = 6
     separator_color = frame
-
     sort = yes
-    idle_threshold = 120
-    font = monospace 10
+
+    font = JetBrainsMono Nerd Font 10
     line_height = 0
     markup = full
+    format = "<b>%s</b>\n%b"
     alignment = left
     vertical_alignment = center
     show_age_threshold = 60
-    word_wrap = yes
+    ellipsize = middle
+    ignore_newline = no
     stack_duplicates = true
     hide_duplicate_count = false
-
     show_indicators = yes
 
-    min_icon_size = 0
+    enable_recursive_icon_lookup = true
+    icon_theme = Adwaita
+    icon_position = left
+    min_icon_size = 32
     max_icon_size = 64
 
-    icon_path = /usr/share/icons/Papirus-Dark/16x16/status/:/usr/share/icons/Papirus-Dark/16x16/devices/:/usr/share/icons/Papirus-Dark/16x16/actions/:/usr/share/icons/Papirus-Dark/16x16/animations/:/usr/share/icons/Papirus-Dark/16x16/apps/:/usr/share/icons/Papirus-Dark/16x16/categories/:/usr/share/icons/Papirus-Dark/16x16/emblems/:/usr/share/icons/Papirus-Dark/16x16/emotes/:/usr/share/icons/Papirus-Dark/16x16/devices/mimetypes:/usr/share/icons/Papirus-Dark/16x16/panel/:/usr/share/icons/Papirus-Dark/16x16/places/
+    sticky_history = yes
+    history_length = 20
 
-    dmenu = /usr/bin/wofi -p dunst:
-    browser = /usr/bin/firefox --new-tab
-
+    dmenu = /usr/bin/dmenu -p dunst: -nb '#1e1e2e' -nf '#cdd6f4' -sb '#cba6f7' -sf '#1e1e2e' -fn 'JetBrainsMono Nerd Font:size=10'
+    browser = /usr/bin/xdg-open
+    always_run_script = true
     title = Dunst
     class = Dunst
+    corner_radius = 0
+    ignore_dbusclose = false
 
-    corner_radius = 10
-    timeout = 5
+    mouse_left_click = close_current
+    mouse_middle_click = do_action, close_current
+    mouse_right_click = close_all
 
 [urgency_low]
     background = "#1e1e2e"
-    foreground = "#CDD6F4"
+    foreground = "#cdd6f4"
+    frame_color = "#6c7086"
+    highlight = "#89b4fa"
+    timeout = 4
 
 [urgency_normal]
     background = "#1e1e2e"
-    foreground = "#CDD6F4"
+    foreground = "#cdd6f4"
+    frame_color = "#b4befe"
+    highlight = "#cba6f7"
+    timeout = 6
 
 [urgency_critical]
     background = "#1e1e2e"
-    foreground = "#CDD6F4"
-    frame_color = "#FAB387"
+    foreground = "#cdd6f4"
+    frame_color = "#f38ba8"
+    highlight = "#f38ba8"
+    timeout = 0
