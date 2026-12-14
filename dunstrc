@@ -31,7 +31,7 @@
     separator_color = frame
     sort = yes
 
-    font = JetBrainsMono Nerd Font 10
+    font = Sans 10
     line_height = 0
     markup = full
     format = "<b>%s</b>\n%b"
@@ -53,7 +53,7 @@
     sticky_history = yes
     history_length = 20
 
-    dmenu = /usr/bin/dmenu -p dunst: -nb '#1e1e2e' -nf '#cdd6f4' -sb '#cba6f7' -sf '#1e1e2e' -fn 'JetBrainsMono Nerd Font:size=10'
+    dmenu = /usr/bin/dmenu -p dunst: -nb '#1e1e2e' -nf '#cdd6f4' -sb '#cba6f7' -sf '#1e1e2e' -fn 'Sans:size=10'
     browser = /usr/bin/xdg-open
     always_run_script = true
     title = Dunst

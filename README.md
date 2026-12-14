@@ -1,6 +1,6 @@
 # Dunst Configuration (Catppuccin Mocha)
 
-Minimal [Dunst](https://dunst-project.org/) (`1.13+`) notification configuration styled with **Catppuccin Mocha** and **JetBrainsMono Nerd Font**.
+Minimal [Dunst](https://dunst-project.org/) (`1.13+`) notification configuration styled with **Catppuccin Mocha**.
 
 ## One-Line Install
 
